@@ -1,0 +1,52 @@
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Decorative coffee ring and gold foil pattern">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c130d"/>
+      <stop offset="55%" stop-color="#241a14"/>
+      <stop offset="100%" stop-color="#3a281f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#b3823f" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#b3823f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="foil" width="14" height="14" patternTransform="rotate(35)" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="none"/>
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#d3b077" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <rect width="1600" height="900" fill="url(#foil)"/>
+
+  <g fill="none" stroke="#d3b077">
+    <circle cx="1180" cy="230" r="230" stroke-opacity="0.16" stroke-width="10"/>
+    <circle cx="1180" cy="230" r="210" stroke-opacity="0.10" stroke-width="3"/>
+    <circle cx="1240" cy="205" r="150" stroke-opacity="0.22" stroke-width="6"/>
+
+    <circle cx="1400" cy="560" r="150" stroke-opacity="0.14" stroke-width="8"/>
+    <circle cx="1400" cy="560" r="128" stroke-opacity="0.08" stroke-width="2"/>
+
+    <circle cx="1030" cy="640" r="90" stroke-opacity="0.18" stroke-width="5"/>
+  </g>
+
+  <g fill="none" stroke="#d3b077" stroke-opacity="0.28" stroke-width="2.5">
+    <g transform="translate(1300,760) rotate(-18)">
+      <ellipse cx="0" cy="0" rx="34" ry="20"/>
+      <path d="M -20 0 Q 0 -10 20 0" />
+    </g>
+    <g transform="translate(1360,790) rotate(12)">
+      <ellipse cx="0" cy="0" rx="26" ry="15"/>
+      <path d="M -15 0 Q 0 -8 15 0" />
+    </g>
+    <g transform="translate(160,140) rotate(24)">
+      <ellipse cx="0" cy="0" rx="22" ry="13"/>
+      <path d="M -13 0 Q 0 -7 13 0" />
+    </g>
+  </g>
+
+  <g stroke="#b3823f" stroke-opacity="0.2" stroke-width="1.5">
+    <line x1="0" y1="120" x2="260" y2="120"/>
+    <line x1="0" y1="132" x2="180" y2="132"/>
+  </g>
+</svg>

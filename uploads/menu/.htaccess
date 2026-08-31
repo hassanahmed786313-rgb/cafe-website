@@ -1,0 +1,14 @@
+# Block direct execution of PHP (and other script) files uploaded to this folder.
+# Image files (jpg, png, webp) are unaffected and continue to load normally.
+<IfModule mod_authz_core.c>
+    <FilesMatch "\.(php|php3|php4|php5|php7|phtml|phar|pl|py|cgi|sh)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+
+<IfModule !mod_authz_core.c>
+    <FilesMatch "\.(php|php3|php4|php5|php7|phtml|phar|pl|py|cgi|sh)$">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+</IfModule>

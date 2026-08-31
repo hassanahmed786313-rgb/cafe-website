@@ -1,0 +1,6 @@
+# Custom 404 page for Cafe Aurora
+# NOTE: This path is set by Apache, not PHP, so it can't read BASE_URL.
+# Keep this in sync with BASE_URL in includes/functions.php:
+#   local XAMPP subfolder -> /cafe-website/404.php
+#   hosted at domain root  -> /404.php
+ErrorDocument 404 /404.php

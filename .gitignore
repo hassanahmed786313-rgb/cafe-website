@@ -1,0 +1,12 @@
+# Local environment files (never commit real credentials)
+.env
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependency folders (if you ever add any)
+/vendor/
+/node_modules/
